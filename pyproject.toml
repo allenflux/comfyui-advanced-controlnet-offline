@@ -1,0 +1,15 @@
+[project]
+name = "comfyui-advanced-controlnet-offline"
+description = "Offline-ready, memory-guarded repackaging of ComfyUI-Advanced-ControlNet with zero startup pip/network side effects and preflight RAM/VRAM OOM guards."
+version = "1.6.1"
+license = { file = "LICENSE" }
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/allenflux/comfyui-advanced-controlnet-offline"
+Upstream = "https://github.com/Kosinkadink/ComfyUI-Advanced-ControlNet"
+
+[tool.comfy]
+PublisherId = "thirdparty"
+DisplayName = "ComfyUI-Advanced-ControlNet (Offline)"
+Icon = ""
