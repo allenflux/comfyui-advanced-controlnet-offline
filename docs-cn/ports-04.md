@@ -1,4 +1,4 @@
-# ComfyUI-Advanced-ControlNet · 接线图册
+# Advanced ControlNet · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-03.md)　·　[下一页](ports-05.md)
 
@@ -21,17 +21,7 @@
 
 工作流标识 `LatentKeyframe`　·　菜单 `Adv-ControlNet 🛂🅐🅒🅝/keyframes`
 
-```mermaid
-flowchart LR
-    N["Latent Keyframe"]
-    A["batch_index · INT<br/>strength · FLOAT"] -->|必填| N
-    B["prev_latent_kf · LATENT_KEYFRAME"] -->|可选| N
-    N -->|输出| Z["LATENT_KF · LATENT_KEYFRAME"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Latent Keyframe 🛂🅐🅒🅝 · 接线图](art/node-031.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -46,17 +36,7 @@ flowchart LR
 
 工作流标识 `ACN_TimestepKeyframeFromStrengthList`　·　菜单 `Adv-ControlNet 🛂🅐🅒🅝/keyframes`
 
-```mermaid
-flowchart LR
-    N["Timestep Keyframe From List"]
-    A["float_strengths · FLOAT<br/>start_percent · FLOAT<br/>end_percent · FLOAT"] -->|必填| N
-    B["prev_timestep_kf · TIMESTEP_KEYFRAME<br/>cn_weights · CONTROL_NET_WEIGHTS<br/>latent_keyframe · LATENT_KEYFRAME<br/>null_latent_kf_strength · FLOAT<br/>另有 3 项"] -->|可选| N
-    N -->|输出| Z["TIMESTEP_KF · TIMESTEP_KEYFRAME"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Timestep Keyframe From List 🛂🅐🅒🅝 · 接线图](art/node-032.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -78,17 +58,7 @@ flowchart LR
 
 工作流标识 `ACN_TimestepKeyframeInterpolation`　·　菜单 `Adv-ControlNet 🛂🅐🅒🅝/keyframes`
 
-```mermaid
-flowchart LR
-    N["Timestep Keyframe Interp."]
-    A["start_percent · FLOAT<br/>end_percent · FLOAT<br/>strength_start · FLOAT<br/>strength_end · FLOAT<br/>另有 2 项"] -->|必填| N
-    B["prev_timestep_kf · TIMESTEP_KEYFRAME<br/>cn_weights · CONTROL_NET_WEIGHTS<br/>latent_keyframe · LATENT_KEYFRAME<br/>null_latent_kf_strength · FLOAT<br/>另有 3 项"] -->|可选| N
-    N -->|输出| Z["TIMESTEP_KF · TIMESTEP_KEYFRAME"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Timestep Keyframe Interp. 🛂🅐🅒🅝 · 接线图](art/node-033.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -113,17 +83,7 @@ flowchart LR
 
 工作流标识 `TimestepKeyframe`　·　菜单 `Adv-ControlNet 🛂🅐🅒🅝/keyframes`
 
-```mermaid
-flowchart LR
-    N["Timestep Keyframe"]
-    A["start_percent · FLOAT"] -->|必填| N
-    B["prev_timestep_kf · TIMESTEP_KEYFRAME<br/>strength · FLOAT<br/>cn_weights · CONTROL_NET_WEIGHTS<br/>latent_keyframe · LATENT_KEYFRAME<br/>另有 4 项"] -->|可选| N
-    N -->|输出| Z["TIMESTEP_KF · TIMESTEP_KEYFRAME"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Timestep Keyframe 🛂🅐🅒🅝 · 接线图](art/node-034.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -144,17 +104,7 @@ flowchart LR
 
 工作流标识 `ACN_AnimaLLLiteLoaderAdvanced`　·　菜单 `Adv-ControlNet 🛂🅐🅒🅝/loaders`
 
-```mermaid
-flowchart LR
-    N["Load Anima LLLite Model"]
-    A["model_patch · COMBO"] -->|必填| N
-    B["timestep_kf · TIMESTEP_KEYFRAME"] -->|可选| N
-    N -->|输出| Z["CONTROL_NET"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Load Anima LLLite Model 🛂🅐🅒🅝 · 接线图](art/node-035.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -168,15 +118,7 @@ flowchart LR
 
 工作流标识 `ACN_DefaultUniversalWeights`　·　菜单 `Adv-ControlNet 🛂🅐🅒🅝/weights`
 
-```mermaid
-flowchart LR
-    N["Default Weights"]
-    B["cn_extras · CN_WEIGHTS_EXTRAS"] -->|可选| N
-    N -->|输出| Z["CN_WEIGHTS · CONTROL_NET_WEIGHTS<br/>TK_SHORTCUT · TIMESTEP_KEYFRAME"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Default Weights 🛂🅐🅒🅝 · 接线图](art/node-036.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -190,17 +132,7 @@ flowchart LR
 
 工作流标识 `ScaledSoftMaskedUniversalWeights`　·　菜单 `Adv-ControlNet 🛂🅐🅒🅝/weights`
 
-```mermaid
-flowchart LR
-    N["Scaled Soft Masked Weights"]
-    A["mask · MASK<br/>min_base_multiplier · FLOAT<br/>max_base_multiplier · FLOAT"] -->|必填| N
-    B["uncond_multiplier · FLOAT<br/>cn_extras · CN_WEIGHTS_EXTRAS"] -->|可选| N
-    N -->|输出| Z["CN_WEIGHTS · CONTROL_NET_WEIGHTS<br/>TK_SHORTCUT · TIMESTEP_KEYFRAME"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Scaled Soft Masked Weights 🛂🅐🅒🅝 · 接线图](art/node-037.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -218,17 +150,7 @@ flowchart LR
 
 工作流标识 `ACN_ScaledSoftControlNetWeights`　·　菜单 `Adv-ControlNet 🛂🅐🅒🅝/weights`
 
-```mermaid
-flowchart LR
-    N["Scaled Soft Weights"]
-    A["base_multiplier · FLOAT"] -->|必填| N
-    B["uncond_multiplier · FLOAT<br/>cn_extras · CN_WEIGHTS_EXTRAS"] -->|可选| N
-    N -->|输出| Z["CN_WEIGHTS · CONTROL_NET_WEIGHTS<br/>TK_SHORTCUT · TIMESTEP_KEYFRAME"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Scaled Soft Weights 🛂🅐🅒🅝 · 接线图](art/node-038.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -244,17 +166,7 @@ flowchart LR
 
 工作流标识 `ACN_CustomControlNetWeightsAnima`　·　菜单 `Adv-ControlNet 🛂🅐🅒🅝/weights/ControlNet`
 
-```mermaid
-flowchart LR
-    N["ControlNet Custom Weights  Anima"]
-    A["block_0 · FLOAT<br/>block_1 · FLOAT<br/>block_2 · FLOAT<br/>block_3 · FLOAT<br/>另有 24 项"] -->|必填| N
-    B["uncond_multiplier · FLOAT<br/>cn_extras · CN_WEIGHTS_EXTRAS"] -->|可选| N
-    N -->|输出| Z["CN_WEIGHTS · CONTROL_NET_WEIGHTS<br/>TK_SHORTCUT · TIMESTEP_KEYFRAME"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![ControlNet Custom Weights (Anima) 🛂🅐🅒🅝 · 接线图](art/node-039.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -297,17 +209,7 @@ flowchart LR
 
 工作流标识 `ACN_CustomControlNetWeightsFlux`　·　菜单 `Adv-ControlNet 🛂🅐🅒🅝/weights/ControlNet`
 
-```mermaid
-flowchart LR
-    N["ControlNet Custom Weights  Flux"]
-    A["input_0 · FLOAT<br/>input_1 · FLOAT<br/>input_2 · FLOAT<br/>input_3 · FLOAT<br/>另有 15 项"] -->|必填| N
-    B["uncond_multiplier · FLOAT<br/>cn_extras · CN_WEIGHTS_EXTRAS"] -->|可选| N
-    N -->|输出| Z["CN_WEIGHTS · CONTROL_NET_WEIGHTS<br/>TK_SHORTCUT · TIMESTEP_KEYFRAME"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![ControlNet Custom Weights (Flux) 🛂🅐🅒🅝 · 接线图](art/node-040.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

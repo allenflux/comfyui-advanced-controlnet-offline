@@ -1,4 +1,4 @@
-# ComfyUI-Advanced-ControlNet · 接线图册
+# Advanced ControlNet · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-01.md)　·　[下一页](ports-03.md)
 
@@ -21,17 +21,7 @@
 
 工作流标识 `ACN_AdvancedControlNetApply_v2`　·　菜单 `Adv-ControlNet 🛂🅐🅒🅝`
 
-```mermaid
-flowchart LR
-    N["Apply Advanced ControlNet"]
-    A["positive · CONDITIONING<br/>negative · CONDITIONING<br/>control_net · CONTROL_NET<br/>image · IMAGE<br/>另有 3 项"] -->|必填| N
-    B["mask_optional · MASK<br/>timestep_kf · TIMESTEP_KEYFRAME<br/>latent_kf_override · LATENT_KEYFRAME<br/>weights_override · CONTROL_NET_WEIGHTS<br/>另有 2 项"] -->|可选| N
-    N -->|输出| Z["positive · CONDITIONING<br/>negative · CONDITIONING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Apply Advanced ControlNet 🛂🅐🅒🅝 · 接线图](art/node-011.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -57,17 +47,7 @@ flowchart LR
 
 工作流标识 `ACN_AdvancedControlNetApplySingle_v2`　·　菜单 `Adv-ControlNet 🛂🅐🅒🅝`
 
-```mermaid
-flowchart LR
-    N["Apply Advanced ControlNet(1)"]
-    A["conditioning · CONDITIONING<br/>control_net · CONTROL_NET<br/>image · IMAGE<br/>strength · FLOAT<br/>另有 2 项"] -->|必填| N
-    B["mask_optional · MASK<br/>timestep_kf · TIMESTEP_KEYFRAME<br/>latent_kf_override · LATENT_KEYFRAME<br/>weights_override · CONTROL_NET_WEIGHTS<br/>另有 2 项"] -->|可选| N
-    N -->|输出| Z["CONDITIONING<br/>model_opt · MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Apply Advanced ControlNet(1) 🛂🅐🅒🅝 · 接线图](art/node-012.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -92,17 +72,7 @@ flowchart LR
 
 工作流标识 `ACN_DiffControlNetLoaderAdvanced`　·　菜单 `Adv-ControlNet 🛂🅐🅒🅝`
 
-```mermaid
-flowchart LR
-    N["Load Advanced ControlNet Model (diff)"]
-    A["model · MODEL<br/>cnet · COMBO"] -->|必填| N
-    B["_tk_opt · TIMESTEP_KEYFRAME"] -->|可选| N
-    N -->|输出| Z["CONTROL_NET"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Load Advanced ControlNet Model (diff) 🛂🅐🅒🅝 · 接线图](art/node-013.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -117,17 +87,7 @@ flowchart LR
 
 工作流标识 `ACN_ControlNetLoaderAdvanced`　·　菜单 `Adv-ControlNet 🛂🅐🅒🅝`
 
-```mermaid
-flowchart LR
-    N["Load Advanced ControlNet Model"]
-    A["cnet · COMBO"] -->|必填| N
-    B["_tk_opt · TIMESTEP_KEYFRAME"] -->|可选| N
-    N -->|输出| Z["CONTROL_NET"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Load Advanced ControlNet Model 🛂🅐🅒🅝 · 接线图](art/node-014.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -141,17 +101,7 @@ flowchart LR
 
 工作流标识 `ACN_ControlNet++InputNode`　·　菜单 `Adv-ControlNet 🛂🅐🅒🅝/ControlNet++`
 
-```mermaid
-flowchart LR
-    N["ControlNet++ Input"]
-    A["image · IMAGE<br/>control_type · COMBO"] -->|必填| N
-    B["prev_plus_input · PLUS_INPUT"] -->|可选| N
-    N -->|输出| Z["PLUS_INPUT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![ControlNet++ Input 🛂🅐🅒🅝 · 接线图](art/node-015.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -166,15 +116,7 @@ flowchart LR
 
 工作流标识 `ACN_ControlNet++LoaderAdvanced`　·　菜单 `Adv-ControlNet 🛂🅐🅒🅝/ControlNet++`
 
-```mermaid
-flowchart LR
-    N["Load ControlNet++ Model (Multi)"]
-    A["plus_input · PLUS_INPUT<br/>name · COMBO"] -->|必填| N
-    N -->|输出| Z["CONTROL_NET<br/>IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Load ControlNet++ Model (Multi) 🛂🅐🅒🅝 · 接线图](art/node-016.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -189,15 +131,7 @@ flowchart LR
 
 工作流标识 `ACN_ControlNet++LoaderSingle`　·　菜单 `Adv-ControlNet 🛂🅐🅒🅝/ControlNet++`
 
-```mermaid
-flowchart LR
-    N["Load ControlNet++ Model (Single)"]
-    A["name · COMBO<br/>control_type · COMBO"] -->|必填| N
-    N -->|输出| Z["CONTROL_NET"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Load ControlNet++ Model (Single) 🛂🅐🅒🅝 · 接线图](art/node-017.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -211,15 +145,7 @@ flowchart LR
 
 工作流标识 `ACN_CtrLoRALoader`　·　菜单 `Adv-ControlNet 🛂🅐🅒🅝/CtrLoRA`
 
-```mermaid
-flowchart LR
-    N["Load CtrLoRA Model"]
-    A["base · COMBO<br/>lora · COMBO"] -->|必填| N
-    N -->|输出| Z["CONTROL_NET"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Load CtrLoRA Model 🛂🅐🅒🅝 · 接线图](art/node-018.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -233,15 +159,7 @@ flowchart LR
 
 工作流标识 `ACN_ReferenceControlNetFinetune`　·　菜单 `Adv-ControlNet 🛂🅐🅒🅝/Reference`
 
-```mermaid
-flowchart LR
-    N["Reference ControlNet (Finetune)"]
-    A["attn_style_fidelity · FLOAT<br/>attn_ref_weight · FLOAT<br/>attn_strength · FLOAT<br/>adain_style_fidelity · FLOAT<br/>另有 2 项"] -->|必填| N
-    N -->|输出| Z["CONTROL_NET"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Reference ControlNet (Finetune) 🛂🅐🅒🅝 · 接线图](art/node-019.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -259,15 +177,7 @@ flowchart LR
 
 工作流标识 `ACN_ReferenceControlNet`　·　菜单 `Adv-ControlNet 🛂🅐🅒🅝/Reference`
 
-```mermaid
-flowchart LR
-    N["Reference ControlNet"]
-    A["reference_type · COMBO<br/>style_fidelity · FLOAT<br/>ref_weight · FLOAT"] -->|必填| N
-    N -->|输出| Z["CONTROL_NET"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Reference ControlNet 🛂🅐🅒🅝 · 接线图](art/node-020.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

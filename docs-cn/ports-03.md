@@ -1,4 +1,4 @@
-# ComfyUI-Advanced-ControlNet · 接线图册
+# Advanced ControlNet · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-02.md)　·　[下一页](ports-04.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `ACN_ReferencePreprocessor`　·　菜单 `Adv-ControlNet 🛂🅐🅒🅝/Reference/preprocess`
 
-```mermaid
-flowchart LR
-    N["Reference Preproccessor"]
-    A["image · IMAGE<br/>vae · VAE<br/>latent_size · LATENT"] -->|必填| N
-    N -->|输出| Z["proc_IMAGE · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Reference Preproccessor 🛂🅐🅒🅝 · 接线图](art/node-021.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -44,17 +36,7 @@ flowchart LR
 
 工作流标识 `ACN_SparseCtrlLoaderAdvanced`　·　菜单 `Adv-ControlNet 🛂🅐🅒🅝/SparseCtrl`
 
-```mermaid
-flowchart LR
-    N["Load SparseCtrl Model"]
-    A["sparsectrl_name · COMBO<br/>use_motion · BOOLEAN<br/>motion_strength · FLOAT<br/>motion_scale · FLOAT"] -->|必填| N
-    B["sparse_method · SPARSE_METHOD<br/>tk_optional · TIMESTEP_KEYFRAME<br/>context_aware · COMBO<br/>sparse_hint_mult · FLOAT<br/>另有 2 项"] -->|可选| N
-    N -->|输出| Z["CONTROL_NET"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Load SparseCtrl Model 🛂🅐🅒🅝 · 接线图](art/node-022.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -76,15 +58,7 @@ flowchart LR
 
 工作流标识 `ACN_SparseCtrlIndexMethodNode`　·　菜单 `Adv-ControlNet 🛂🅐🅒🅝/SparseCtrl`
 
-```mermaid
-flowchart LR
-    N["SparseCtrl Index Method"]
-    A["indexes · STRING"] -->|必填| N
-    N -->|输出| Z["SPARSE_METHOD"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![SparseCtrl Index Method 🛂🅐🅒🅝 · 接线图](art/node-023.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -97,15 +71,7 @@ flowchart LR
 
 工作流标识 `ACN_SparseCtrlSpreadMethodNode`　·　菜单 `Adv-ControlNet 🛂🅐🅒🅝/SparseCtrl`
 
-```mermaid
-flowchart LR
-    N["SparseCtrl Spread Method"]
-    A["spread · COMBO"] -->|必填| N
-    N -->|输出| Z["SPARSE_METHOD"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![SparseCtrl Spread Method 🛂🅐🅒🅝 · 接线图](art/node-024.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -118,17 +84,7 @@ flowchart LR
 
 工作流标识 `ACN_SparseCtrlMergedLoaderAdvanced`　·　菜单 `Adv-ControlNet 🛂🅐🅒🅝/SparseCtrl/experimental`
 
-```mermaid
-flowchart LR
-    N["Load Merged SparseCtrl Model"]
-    A["sparsectrl_name · COMBO<br/>control_net_name · COMBO<br/>use_motion · BOOLEAN<br/>motion_strength · FLOAT<br/>另有 1 项"] -->|必填| N
-    B["sparse_method · SPARSE_METHOD<br/>tk_optional · TIMESTEP_KEYFRAME"] -->|可选| N
-    N -->|输出| Z["CONTROL_NET"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🧪Load Merged SparseCtrl Model 🛂🅐🅒🅝 · 接线图](art/node-025.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -147,15 +103,7 @@ flowchart LR
 
 工作流标识 `ACN_SparseCtrlWeightExtras`　·　菜单 `Adv-ControlNet 🛂🅐🅒🅝/SparseCtrl/extras`
 
-```mermaid
-flowchart LR
-    N["SparseCtrl Weight Extras"]
-    B["cn_extras · CN_WEIGHTS_EXTRAS<br/>sparse_hint_mult · FLOAT<br/>sparse_nonhint_mult · FLOAT<br/>sparse_mask_mult · FLOAT"] -->|可选| N
-    N -->|输出| Z["cn_extras · CN_WEIGHTS_EXTRAS"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![SparseCtrl Weight Extras 🛂🅐🅒🅝 · 接线图](art/node-026.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -171,15 +119,7 @@ flowchart LR
 
 工作流标识 `ACN_SparseCtrlRGBPreprocessor`　·　菜单 `Adv-ControlNet 🛂🅐🅒🅝/SparseCtrl/preprocess`
 
-```mermaid
-flowchart LR
-    N["RGB SparseCtrl"]
-    A["image · IMAGE<br/>vae · VAE<br/>latent_size · LATENT"] -->|必填| N
-    N -->|输出| Z["proc_IMAGE · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![RGB SparseCtrl 🛂🅐🅒🅝 · 接线图](art/node-027.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -194,17 +134,7 @@ flowchart LR
 
 工作流标识 `LatentKeyframeBatchedGroup`　·　菜单 `Adv-ControlNet 🛂🅐🅒🅝/keyframes`
 
-```mermaid
-flowchart LR
-    N["Latent Keyframe From List"]
-    A["float_strengths · FLOAT"] -->|必填| N
-    B["prev_latent_kf · LATENT_KEYFRAME<br/>print_keyframes · BOOLEAN"] -->|可选| N
-    N -->|输出| Z["LATENT_KF · LATENT_KEYFRAME"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Latent Keyframe From List 🛂🅐🅒🅝 · 接线图](art/node-028.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -219,17 +149,7 @@ flowchart LR
 
 工作流标识 `LatentKeyframeGroup`　·　菜单 `Adv-ControlNet 🛂🅐🅒🅝/keyframes`
 
-```mermaid
-flowchart LR
-    N["Latent Keyframe Group"]
-    A["index_strengths · STRING"] -->|必填| N
-    B["prev_latent_kf · LATENT_KEYFRAME<br/>latent_optional · LATENT<br/>print_keyframes · BOOLEAN"] -->|可选| N
-    N -->|输出| Z["LATENT_KF · LATENT_KEYFRAME"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Latent Keyframe Group 🛂🅐🅒🅝 · 接线图](art/node-029.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -245,17 +165,7 @@ flowchart LR
 
 工作流标识 `LatentKeyframeTiming`　·　菜单 `Adv-ControlNet 🛂🅐🅒🅝/keyframes`
 
-```mermaid
-flowchart LR
-    N["Latent Keyframe Interp."]
-    A["batch_index_from · INT<br/>batch_index_to_excl · INT<br/>strength_from · FLOAT<br/>strength_to · FLOAT<br/>另有 1 项"] -->|必填| N
-    B["prev_latent_kf · LATENT_KEYFRAME<br/>print_keyframes · BOOLEAN"] -->|可选| N
-    N -->|输出| Z["LATENT_KF · LATENT_KEYFRAME"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Latent Keyframe Interp. 🛂🅐🅒🅝 · 接线图](art/node-030.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

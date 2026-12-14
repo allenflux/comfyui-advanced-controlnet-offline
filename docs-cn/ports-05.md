@@ -1,4 +1,4 @@
-# ComfyUI-Advanced-ControlNet · 接线图册
+# Advanced ControlNet · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-04.md)
 
@@ -17,17 +17,7 @@
 
 工作流标识 `ACN_CustomControlNetWeightsSD15`　·　菜单 `Adv-ControlNet 🛂🅐🅒🅝/weights/ControlNet`
 
-```mermaid
-flowchart LR
-    N["ControlNet Custom Weights  SD1.5"]
-    A["output_0 · FLOAT<br/>output_1 · FLOAT<br/>output_2 · FLOAT<br/>output_3 · FLOAT<br/>另有 9 项"] -->|必填| N
-    B["uncond_multiplier · FLOAT<br/>cn_extras · CN_WEIGHTS_EXTRAS"] -->|可选| N
-    N -->|输出| Z["CN_WEIGHTS · CONTROL_NET_WEIGHTS<br/>TK_SHORTCUT · TIMESTEP_KEYFRAME"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![ControlNet Custom Weights (SD1.5) 🛂🅐🅒🅝 · 接线图](art/node-041.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -55,17 +45,7 @@ flowchart LR
 
 工作流标识 `ACN_SoftControlNetWeightsSD15`　·　菜单 `Adv-ControlNet 🛂🅐🅒🅝/weights/ControlNet`
 
-```mermaid
-flowchart LR
-    N["ControlNet Soft Weights  SD1.5"]
-    A["output_0 · FLOAT<br/>output_1 · FLOAT<br/>output_2 · FLOAT<br/>output_3 · FLOAT<br/>另有 9 项"] -->|必填| N
-    B["uncond_multiplier · FLOAT<br/>cn_extras · CN_WEIGHTS_EXTRAS"] -->|可选| N
-    N -->|输出| Z["CN_WEIGHTS · CONTROL_NET_WEIGHTS<br/>TK_SHORTCUT · TIMESTEP_KEYFRAME"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![ControlNet Soft Weights (SD1.5) 🛂🅐🅒🅝 · 接线图](art/node-042.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -93,17 +73,7 @@ flowchart LR
 
 工作流标识 `ACN_CustomT2IAdapterWeights`　·　菜单 `Adv-ControlNet 🛂🅐🅒🅝/weights/T2IAdapter`
 
-```mermaid
-flowchart LR
-    N["T2IAdapter Custom Weights"]
-    A["input_0 · FLOAT<br/>input_1 · FLOAT<br/>input_2 · FLOAT<br/>input_3 · FLOAT"] -->|必填| N
-    B["uncond_multiplier · FLOAT<br/>cn_extras · CN_WEIGHTS_EXTRAS"] -->|可选| N
-    N -->|输出| Z["CN_WEIGHTS · CONTROL_NET_WEIGHTS<br/>TK_SHORTCUT · TIMESTEP_KEYFRAME"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![T2IAdapter Custom Weights 🛂🅐🅒🅝 · 接线图](art/node-043.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -122,17 +92,7 @@ flowchart LR
 
 工作流标识 `ACN_SoftT2IAdapterWeights`　·　菜单 `Adv-ControlNet 🛂🅐🅒🅝/weights/T2IAdapter`
 
-```mermaid
-flowchart LR
-    N["T2IAdapter Soft Weights"]
-    A["input_0 · FLOAT<br/>input_1 · FLOAT<br/>input_2 · FLOAT<br/>input_3 · FLOAT"] -->|必填| N
-    B["uncond_multiplier · FLOAT<br/>cn_extras · CN_WEIGHTS_EXTRAS"] -->|可选| N
-    N -->|输出| Z["CN_WEIGHTS · CONTROL_NET_WEIGHTS<br/>TK_SHORTCUT · TIMESTEP_KEYFRAME"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![T2IAdapter Soft Weights 🛂🅐🅒🅝 · 接线图](art/node-044.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -151,17 +111,7 @@ flowchart LR
 
 工作流标识 `ACN_AnimaLLLiteExtras`　·　菜单 `Adv-ControlNet 🛂🅐🅒🅝/weights/extras`
 
-```mermaid
-flowchart LR
-    N["Anima LLLite Extras"]
-    A["inpaint_mask · MASK"] -->|必填| N
-    B["cn_extras · CN_WEIGHTS_EXTRAS"] -->|可选| N
-    N -->|输出| Z["cn_extras · CN_WEIGHTS_EXTRAS"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Anima LLLite Extras 🛂🅐🅒🅝 · 接线图](art/node-045.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -175,17 +125,7 @@ flowchart LR
 
 工作流标识 `ACN_ExtrasMiddleMult`　·　菜单 `Adv-ControlNet 🛂🅐🅒🅝/weights/extras`
 
-```mermaid
-flowchart LR
-    N["Middle Weight Extras"]
-    A["middle_mult · FLOAT"] -->|必填| N
-    B["cn_extras · CN_WEIGHTS_EXTRAS"] -->|可选| N
-    N -->|输出| Z["cn_extras · CN_WEIGHTS_EXTRAS"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Middle Weight Extras 🛂🅐🅒🅝 · 接线图](art/node-046.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
